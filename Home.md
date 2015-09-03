@@ -12,3 +12,4 @@ Musket Doom needs some sort of a launcher program for at least client use and ma
 6. Should server configurations be saveable/loadable when running the launcher program?
 
 # Concept
+![This is the concept image of the launcher](http://i.imgur.com/KpzRuNR.png)
