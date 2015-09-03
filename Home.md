@@ -2,6 +2,9 @@
 
 Musket Doom needs some sort of a launcher program for at least client use and maybe server use too, since Doom (and PrBoom) fundamentally run in network mode only over a commandline argument (-net <address> to join, for host various options are available when running prboom-game-server binary). So a user-friendly launcher program is needed if the game is to have any chance at success except at lan parties.
 
+## Links
+http://www.gtk.org/
+
 ## Questions to consider
 
 1. Does the launcher program support running the server too, or only the client?
